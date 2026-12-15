@@ -1,0 +1,119 @@
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #176b45;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main Content */
+main {
+    background-color: white;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Image */
+img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* Headings */
+h2 {
+    color: #176b45;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #176b45;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Course Selection */
+.course {
+    margin-bottom: 12px;
+}
+
+.course input {
+    margin-right: 8px;
+}
+
+.course label {
+    display: inline;
+    font-weight: normal;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #e6c229;
+    color: #222;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d4af20;
+}
+
+/* Footer */
+footer {
+    background-color: #176b45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
